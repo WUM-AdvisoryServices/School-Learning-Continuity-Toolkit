@@ -33,3 +33,10 @@ School heads, primary teachers, school management committees, district education
 5. Keep family contacts, individual learner records, locations and incident details out of this public repository.
 
 [Sources and policy references](REFERENCES.md) · [WUM project portfolio](https://wum-advisory.vercel.app/#/projects) · [Related CRIT infrastructure toolkit](https://github.com/WUM-AdvisoryServices/CRIT-Climate-Resilient-School-Infrastructure-Toolkit)
+
+## Short training videos
+
+- [Activate Learning Continuity](Videos/activate-learning-continuity.mp4?raw=true) (36 seconds) covers verifying a closure notice, messaging families, starting offline learning, and planning the return.
+- [Run a Tabletop Continuity Drill](Videos/run-a-tabletop-drill.mp4?raw=true) (36 seconds) covers simulating a closure, testing backup routes, and assigning corrective actions.
+
+Both are silent, with instructions displayed on screen. [Read both transcripts](Videos/README.md).
