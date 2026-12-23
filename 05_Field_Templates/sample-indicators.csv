@@ -1,0 +1,5 @@
+school_code,event_code,cutoff_date,indicator,numerator,denominator,value,unit,evidence_reference,notes
+DEMO-SCHOOL,DEMO-DRILL,2027-03-12,Time to first approved notice,,,24,minutes,Synthetic exercise,Invented example
+DEMO-SCHOOL,DEMO-DRILL,2027-03-12,Family acknowledgement,44,50,88,percent,Synthetic exercise,Invented example
+DEMO-SCHOOL,DEMO-DRILL,2027-03-12,Access to learning,54,60,90,percent,Synthetic exercise,Invented example
+DEMO-SCHOOL,DEMO-DRILL,2027-03-12,High priority actions closed,2,3,67,percent rounded,Synthetic exercise,Invented example
