@@ -40,3 +40,14 @@ School heads, primary teachers, school management committees, district education
 - [Run a Tabletop Continuity Drill](Videos/run-a-tabletop-drill.mp4?raw=true) (36 seconds) covers simulating a closure, testing backup routes, and assigning corrective actions.
 
 Both are silent, with instructions displayed on screen. [Read both transcripts](Videos/README.md).
+
+## Project relevancy and target population
+
+[![Planning relevancy](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FWUM-AdvisoryServices%2FSchool-Learning-Continuity-Toolkit%2Fmain%2Fvisuals%2Fgenerated%2Frelevancy.json)](visuals/generated/assessment.md)
+[![Planned SDG alignment](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FWUM-AdvisoryServices%2FSchool-Learning-Continuity-Toolkit%2Fmain%2Fvisuals%2Fgenerated%2Fsdg.json)](visuals/project.json)
+
+![Planned target population by group. Planning counts and sources are in the demographic table.](visuals/generated/demographics.svg)
+
+[Demographic table and source](visuals/generated/demographics.md) · [Scoring and update guide](VISUALIZATION.md)
+
+Target groups and settings are planning assumptions pending field validation.

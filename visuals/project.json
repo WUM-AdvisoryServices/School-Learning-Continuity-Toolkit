@@ -1,0 +1,61 @@
+{
+  "project": "School Learning Continuity Toolkit",
+  "audience": "Grade IV–V learners and primary school teams in one proposed Punjab district",
+  "timezone": "Asia/Karachi",
+  "relevancy": {
+    "label": "Planning relevancy",
+    "start": null,
+    "end": null,
+    "priority_months": [],
+    "basis": "The pilot plan covers six relative months. Calendar dates and local priority months await confirmation.",
+    "colors": {
+      "high": "#166534",
+      "moderate": "#854d0e",
+      "low": "#475569"
+    }
+  },
+  "sdg": [
+    4
+  ],
+  "demographics": {
+    "source": "README.md and PILOT_PLAN.md · planning assumptions pending field validation",
+    "accent": "#087f72",
+    "dimensions": [
+      {
+        "label": "Learners",
+        "categories": [
+          {
+            "label": "Grades IV–V (planned: up to 180 learners)",
+            "percent": null
+          }
+        ]
+      },
+      {
+        "label": "Delivery and support",
+        "categories": [
+          {
+            "label": "Primary school heads and teachers",
+            "percent": null
+          },
+          {
+            "label": "School management committees and district education teams",
+            "percent": null
+          },
+          {
+            "label": "Approved local implementation partner",
+            "percent": null
+          }
+        ]
+      },
+      {
+        "label": "Geography",
+        "categories": [
+          {
+            "label": "Three schools in one proposed Punjab district",
+            "percent": null
+          }
+        ]
+      }
+    ]
+  }
+}
